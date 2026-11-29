@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://npas19071974-jpg.github.io/sitemap.xml
